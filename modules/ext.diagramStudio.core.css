@@ -1,0 +1,20 @@
+.ds-graphviz {
+	margin: 1.5em 0;
+	text-align: center;
+	overflow-x: auto;
+}
+
+.ds-graphviz svg {
+	max-width: 100%;
+	height: auto;
+}
+
+.ds-error {
+	color: #d33;
+	background: #fff5f5;
+	border: 1px solid #d33;
+	padding: 1em;
+	font-family: monospace;
+	white-space: pre-wrap;
+	text-align: left;
+}

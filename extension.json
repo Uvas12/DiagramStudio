@@ -1,0 +1,60 @@
+{
+	"name": "DiagramStudio",
+	"version": "0.2.0",
+	"author": [
+		"La rama azul"
+	],
+	"descriptionmsg": "diagramstudio-desc",
+	"type": "parserhook",
+	"license-name": "MIT",
+
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\DiagramStudio\\": "includes/"
+	},
+
+	"Hooks": {
+		"ParserFirstCallInit": "MediaWiki\\Extension\\DiagramStudio\\Hooks::onParserFirstCallInit",
+		"OutputPageParserOutput": "MediaWiki\\Extension\\DiagramStudio\\Hooks::onOutputPageParserOutput",
+		"BeforePageDisplay": "MediaWiki\\Extension\\DiagramStudio\\Hooks::onBeforePageDisplay"
+	},
+
+	"ResourceModules": {
+
+		"ext.diagramStudio.graphviz": {
+
+			"scripts": [
+				"modules/ext.diagramStudio.graphviz.js"
+			],
+
+			"styles": [
+				"modules/ext.diagramStudio.core.css"
+			],
+
+			"targets": [
+				"desktop",
+				"mobile"
+			]
+		},
+		
+        "ext.diagramStudio.mermaid": {
+          "scripts": [
+            "modules/vendor/mermaid/mermaid.min.js",
+            "modules/ext.diagramStudio.mermaid.js"
+          ],
+          "targets": ["desktop", "mobile"]
+        }
+	},
+
+	"ResourceFileModulePaths": {
+		"localBasePath": "",
+		"remoteExtPath": "DiagramStudio"
+	},
+
+	"MessagesDirs": {
+		"DiagramStudio": [
+			"i18n"
+		]
+	},
+
+	"manifest_version": 2
+}
