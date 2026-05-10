@@ -4,6 +4,7 @@
 	"author": [
 		"La rama azul"
 	],
+	"url": "https://github.com/Uvas12/DiagramStudio",
 	"descriptionmsg": "diagramstudio-desc",
 	"type": "parserhook",
 	"license-name": "MIT",
