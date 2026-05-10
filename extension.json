@@ -1,0 +1,50 @@
+{
+	"name": "DiagramStudio",
+	"version": "0.1.0",
+	"author": [
+		"La rama azul"
+	],
+	"descriptionmsg": "diagramstudio-desc",
+	"type": "parserhook",
+	"license-name": "MIT",
+
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\DiagramStudio\\": "includes/"
+	},
+
+	"Hooks": {
+		"ParserFirstCallInit": "MediaWiki\\Extension\\DiagramStudio\\Hooks::onParserFirstCallInit"
+	},
+
+	"ResourceModules": {
+
+		"ext.diagramStudio.graphviz": {
+
+			"scripts": [
+				"modules/ext.diagramStudio.graphviz.js"
+			],
+
+			"styles": [
+				"modules/ext.diagramStudio.core.css"
+			],
+
+			"targets": [
+				"desktop",
+				"mobile"
+			]
+		}
+	},
+
+	"ResourceFileModulePaths": {
+		"localBasePath": "",
+		"remoteExtPath": "DiagramStudio"
+	},
+
+	"MessagesDirs": {
+		"DiagramStudio": [
+			"i18n"
+		]
+	},
+
+	"manifest_version": 2
+}

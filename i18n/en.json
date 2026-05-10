@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"La rama azul"
+		]
+	},
+	"diagramstudio-desc": "Client-side Graphviz rendering for MediaWiki."
+}
